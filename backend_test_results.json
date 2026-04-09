@@ -1,0 +1,171 @@
+{
+  "timestamp": "2026-04-09T13:50:46.955979",
+  "total_tests": 27,
+  "passed_tests": 26,
+  "failed_tests": 1,
+  "success_rate": 96.29629629629629,
+  "test_results": [
+    {
+      "test": "User Registration",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:41.095205"
+    },
+    {
+      "test": "Admin Login",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:41.458002"
+    },
+    {
+      "test": "Get Current User (/auth/me)",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:41.559670"
+    },
+    {
+      "test": "User Logout",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:41.693690"
+    },
+    {
+      "test": "Re-login for Holdings",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:42.063498"
+    },
+    {
+      "test": "Add Crypto Holding",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:42.172911"
+    },
+    {
+      "test": "Add Stock Holding",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:42.273926"
+    },
+    {
+      "test": "Get All Holdings",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:42.416279"
+    },
+    {
+      "test": "Update Crypto Holding",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:42.534216"
+    },
+    {
+      "test": "Delete Stock Holding",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:42.639158"
+    },
+    {
+      "test": "Get Popular Coins",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:42.771876"
+    },
+    {
+      "test": "Get Crypto Prices (BTC,ETH)",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:43.153170"
+    },
+    {
+      "test": "Search Coins (bitcoin)",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:43.378551"
+    },
+    {
+      "test": "Get Stock Prices (AAPL,MSFT)",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:44.256929"
+    },
+    {
+      "test": "Get Single Stock Price (AAPL)",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:44.662911"
+    },
+    {
+      "test": "Get BTC Benchmark (30 days)",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:44.965760"
+    },
+    {
+      "test": "Get BTC Benchmark (90 days)",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:45.275302"
+    },
+    {
+      "test": "Get User Alerts",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:45.401899"
+    },
+    {
+      "test": "Check for New Alerts",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:45.505154"
+    },
+    {
+      "test": "Dismiss Alert (dummy ID)",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:45.611077"
+    },
+    {
+      "test": "CSV Import (Coinbase format)",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:45.910109"
+    },
+    {
+      "test": "Get Dashboard Data",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:46.057524"
+    },
+    {
+      "test": "Save Portfolio Snapshot",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:46.163833"
+    },
+    {
+      "test": "Get Portfolio Snapshots",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:46.293457"
+    },
+    {
+      "test": "Get Risk Analytics",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:46.399526"
+    },
+    {
+      "test": "Refresh Crypto Prices",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-04-09T13:50:46.820568"
+    },
+    {
+      "test": "Exchange Import (Invalid Credentials)",
+      "success": false,
+      "details": "Status: 422, Expected: 400, Response: {'detail': [{'type': 'missing', 'loc': ['body'], 'msg': 'Field required', 'input': None, 'url': 'https://errors.pydantic.dev/2.12/v/missing'}]}",
+      "timestamp": "2026-04-09T13:50:46.955046"
+    }
+  ]
+}

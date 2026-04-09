@@ -1,0 +1,84 @@
+{
+  "theme": "Dark",
+  "archetype": "7 (Electric & Neon)",
+  "colors": {
+    "background": "#050505",
+    "card": "#0A0A0B",
+    "accent": "#00F0FF",
+    "positive": "#10B981",
+    "negative": "#EF4444",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "border": "rgba(255, 255, 255, 0.05)",
+    "chart_lines": [
+      "#00F0FF",
+      "#8B5CF6",
+      "#EC4899",
+      "#F59E0B",
+      "#10B981"
+    ]
+  },
+  "typography": {
+    "font_headings": "Unbounded",
+    "font_body": "IBM Plex Sans",
+    "font_numbers": "JetBrains Mono",
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl tracking-tighter font-black",
+      "h2": "text-2xl sm:text-3xl tracking-tight font-bold",
+      "h3": "text-xl sm:text-2xl tracking-tight font-semibold",
+      "h4": "text-lg sm:text-xl tracking-tight",
+      "body": "text-base leading-relaxed",
+      "numbers": "font-mono tracking-tight",
+      "labels": "text-xs tracking-[0.2em] uppercase text-[#A1A1AA]"
+    }
+  },
+  "spacing_and_layout": {
+    "grid_mode": "The Control Room (Mode B)",
+    "container_padding": "p-6 sm:p-8",
+    "gap": "gap-4 sm:gap-6",
+    "rules": [
+      "Mobile-First: Always start with grid-cols-1.",
+      "Density: Every pixel must be utilized. Use h-full on children.",
+      "Data Correlation: Metrics should be close, use tight gaps.",
+      "Subgrid/Stretch: Use align-self: stretch on grid items to fill layout.",
+      "No Jagged Bottoms: Columns must align perfectly at the bottom."
+    ]
+  },
+  "surface_styles": {
+    "header_and_modals": "Glassmorphism: bg-[#050505]/60 backdrop-blur-xl backdrop-saturate-150 border-b border-white/10",
+    "dashboard_cards": "Flat Solid: bg-[#0A0A0B] border border-white/5 rounded-xl shadow-none",
+    "card_hover": "Hover: -translate-y-1 shadow-[0_0_15px_rgba(0,240,255,0.1)] border-[#00F0FF]/30 transition-all duration-300",
+    "buttons_primary": "bg-[#00F0FF] text-[#050505] font-bold hover:bg-[#00F0FF]/80 hover:shadow-[0_0_20px_rgba(0,240,255,0.4)] transition-all",
+    "buttons_secondary": "bg-transparent border border-white/10 text-white hover:border-[#00F0FF]/50 hover:text-[#00F0FF] transition-all"
+  },
+  "components_and_interactions": {
+    "icons_library": "@phosphor-icons/react",
+    "exchange_logos": "react-icons/si (SiCoinbase, SiBinance, SiKraken)",
+    "animations": "framer-motion for card entrances (staggered), page load. Use spring animations.",
+    "charts": "recharts customized with Shadcn. Ensure tooltip uses Glassmorphism and lines have drop-shadow for neon glow.",
+    "hover_states": "Always explicitly set text color on hover. Example: hover:text-[#00F0FF]",
+    "focus_states": "focus:ring-2 focus:ring-[#00F0FF]/50 focus:outline-none",
+    "test_attributes": "All interactive elements MUST include data-testid (e.g., data-testid='import-coinbase-button')."
+  },
+  "media_and_images": {
+    "note": "For a dense crypto dashboard, use vector icons rather than stock photos. Use react-icons/si for exchange logos.",
+    "image_urls": [
+      {
+        "category": "background_texture",
+        "description": "Subtle ambient background for the auth page or empty states.",
+        "url": "https://images.unsplash.com/photo-1614787296891-d1b2b1aced36?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwxfHxiaW5hbmNlJTIwbG9nbyUyMHRyYW5zcGFyZW50fGVufDB8fHx8MTc3NTczNzM3NXww&ixlib=rb-4.1.0&q=85"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Run: yarn add @phosphor-icons/react react-icons framer-motion clsx tailwind-merge",
+    "Setup Tailwind config with colors: #050505 (bg), #0A0A0B (card), #00F0FF (accent).",
+    "Import Google Fonts: 'Unbounded', 'IBM Plex Sans', 'JetBrains Mono'. Update Tailwind config font families.",
+    "Use @phosphor-icons/react for UI icons and react-icons/si for exchange logos (Coinbase, Binance, Kraken).",
+    "Use Shadcn for tables, dropdowns, tabs, but heavily customize to remove standard gray borders and use #0A0A0B backgrounds.",
+    "For the risk panel and summary cards, apply the 'Control Room' dense grid.",
+    "Make chart lines glow using SVG drop-shadow filters or CSS shadow on Recharts lines.",
+    "Modals (Dialog) must use Glassmorphism.",
+    "Ensure every button, input, and table row has a valid data-testid attribute."
+  ]
+}
